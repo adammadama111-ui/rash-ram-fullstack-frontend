@@ -1,0 +1,15 @@
+INSERT INTO users (email,name,password_hash) VALUES ('student1@example.test','Студент 1','56183211e71047b3ebcf0e0a1151c616:920e8baa45c8ec77789e30089a81a81e0228c275d4d554ab216bc54225f6e0f4399a04c883b1f54ed4f9c05e3052833bbb7f00f88e6536db07fd8f4323c9062a');
+INSERT INTO users (email,name,password_hash) VALUES ('student2@example.test','Студент 2','2ac933f03d71b6b870d487607979dc8c:4847c4c1217b4ad57bdbb85af6c4e2049fa9de54780a5352a08685113276bf29268acf494431ad7ff9ebd49306fcdd00ef412cfd70a502c22820070314100c0c');
+INSERT INTO users (email,name,password_hash) VALUES ('student3@example.test','Студент 3','0f3742121bfe9f19ec6532ee42bda52a:2186fad765e89501578c11adb21a313ce193d7073422bde5031d9d30cf6a869a89f330f6aa504bc805bf11130db5838323df745562c85d5cf5b2ead05711aaa8');
+INSERT INTO users (email,name,password_hash) VALUES ('student4@example.test','Студент 4','9ac6ccee30ea97cf7f92340cb27461fb:812e1e43a0175298dc4cb95ed62b1aac09339fd4b9f6d9bfb2a9f308a8d756d50878bda1e24249024355da57620260855e03140bab0e2eee5cfd9b3402b87430');
+INSERT INTO users (email,name,password_hash) VALUES ('student5@example.test','Студент 5','fa94d93961ac58c7bfc9a2f2c25eaf62:a819c76bd7e1f5e4275fe1401e825d462739dbdbbb22bdeba798200235a5d2ce258a419930425cffbddfce7382186114a4ea67fdaa30285dead6e85d062c1f81');
+INSERT INTO subjects (name) VALUES ('Веб-разработка');
+INSERT INTO subjects (name) VALUES ('Дизайн');
+INSERT INTO subjects (name) VALUES ('Математика');
+INSERT INTO subjects (name) VALUES ('Английский язык');
+INSERT INTO subjects (name) VALUES ('Другое');
+INSERT INTO tasks (user_id,subject_id,title,date,priority,done) VALUES (1,1,'Сверстать страницу',date('now','+1 days'),'normal',0);
+INSERT INTO tasks (user_id,subject_id,title,date,priority,done) VALUES (1,2,'Подготовить макет',date('now','+2 days'),'normal',0);
+INSERT INTO tasks (user_id,subject_id,title,date,priority,done) VALUES (1,3,'Решить уравнения',date('now','+3 days'),'normal',0);
+INSERT INTO tasks (user_id,subject_id,title,date,priority,done) VALUES (1,4,'Повторить лексику',date('now','+4 days'),'normal',0);
+INSERT INTO tasks (user_id,subject_id,title,date,priority,done) VALUES (1,5,'Подготовить доклад',date('now','+5 days'),'normal',1);
